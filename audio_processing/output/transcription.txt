@@ -1,0 +1,1 @@
+This sample voice recording is used for testing speech recognition systems.

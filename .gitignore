@@ -2,31 +2,42 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Virtual environment
 .venv/
 venv/
-env/
-
-# IDE
 .idea/
-.vscode/
 
-# Models
-models/*
-!models/.gitkeep
+# Downloaded model weights
+*.pt
+*.pth
+*.h5
+*.keras
+*.safetensors
+*.onnx
+*.gguf
 
-# Data
-data/*
-!data/.gitkeep
+# Model and framework caches
+.cache/
+huggingface_cache/
+ultralytics/
 
-# Logs
+# Generated outputs
+**/output/*
+!**/output/.gitkeep
+
+# Keep small text results
+!audio_processing/output/transcription.txt
+!image_processing/output/classification_results.txt
+
+# Large video and audio files
+*.mp4
+*.avi
+*.mov
+
+# Temporary files
 *.log
+*.tmp
 
-# Environment variables
+# Environment variables and secrets
 .env
-
-# OS
-.DS_Store
-Thumbs.db
+.env.*
+!.env.example

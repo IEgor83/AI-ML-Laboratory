@@ -1,0 +1,33 @@
+Image Classification Results - MobileNetV2
+============================================================
+
+Image: airplane.jpg
+1. airliner: 0.8902 (89.02%)
+2. wing: 0.0316 (3.16%)
+3. airship: 0.0035 (0.35%)
+Inference time: 730.43 ms
+
+Image: banana.jpg
+1. banana: 0.9954 (99.54%)
+2. lemon: 0.0003 (0.03%)
+3. slug: 0.0002 (0.02%)
+Inference time: 57.41 ms
+
+Image: car.jpg
+1. grille: 0.2362 (23.62%)
+2. jeep: 0.1667 (16.67%)
+3. convertible: 0.1228 (12.28%)
+Inference time: 58.91 ms
+
+Image: cat.jpg
+1. tabby: 0.7407 (74.07%)
+2. tiger_cat: 0.0829 (8.29%)
+3. Egyptian_cat: 0.0422 (4.22%)
+Inference time: 97.54 ms
+
+Image: dog.jpg
+1. Pembroke: 0.7920 (79.20%)
+2. Cardigan: 0.1591 (15.91%)
+3. dingo: 0.0035 (0.35%)
+Inference time: 64.36 ms
+
