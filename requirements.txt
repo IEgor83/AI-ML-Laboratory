@@ -1,0 +1,37 @@
+
+# Deep Learning frameworks
+torch==2.15.0
+torchvision==0.29.2
+torchaudio==2.11.1
+tensorflow==2.21.0
+keras==3.16.0
+
+# NLP and Transformers
+transformers==5.27.0
+accelerate==1.16.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+
+# Audio processing
+librosa==1.0.1
+soundfile==0.14.0
+
+# Computer vision and video processing
+ultralytics==8.4.230
+opencv-python==5.1.0.95
+
+# Data processing
+numpy==2.5.5
+scipy==1.18.1
+pandas
+scikit-learn==1.9.1
+
+# API
+fastapi
+uvicorn
+python-multipart
+
+# Utilities
+pillow
+matplotlib
+tqdm
