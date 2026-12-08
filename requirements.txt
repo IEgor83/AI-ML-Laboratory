@@ -15,6 +15,7 @@ sentencepiece==0.2.3
 # Audio processing
 librosa==1.0.1
 soundfile==0.14.0
+jiwer==4.0.0
 
 # Computer vision and video processing
 ultralytics==8.4.230
@@ -23,15 +24,15 @@ opencv-python==5.1.0.95
 # Data processing
 numpy==2.5.5
 scipy==1.18.1
-pandas
+pandas==3.1.2
 scikit-learn==1.9.1
 
 # API
-fastapi
-uvicorn
-python-multipart
+fastapi==0.165.2
+uvicorn==0.56.0
+python-multipart==0.0.34
 
 # Utilities
-pillow
-matplotlib
-tqdm
+pillow==13.0.0
+matplotlib==3.11.2
+tqdm==4.70.1
